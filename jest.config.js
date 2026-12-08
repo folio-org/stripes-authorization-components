@@ -1,5 +1,6 @@
 const path = require('path');
 const stripesJestConfig = require('@folio/jest-config-stripes');
+
 const config = (stripesJestConfig.default || stripesJestConfig).config;
 
 module.exports = {
