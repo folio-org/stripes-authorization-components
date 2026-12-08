@@ -11,6 +11,7 @@
 * [UISAUTHCOM-108](https://folio-org.atlassian.net/browse/UISAUTHCOM-108) Supply `assignedAppIdsMap` prop to the select applications modal.
 * [UISAUTHCOM-111](https://folio-org.atlassian.net/browse/UISAUTHCOM-111) Add `id` prop to Role details pane to resolve pane sizing issues.
 * [UISAUTHCOM-112](https://folio-org.atlassian.net/browse/UISAUTHCOM-112) Resolve issue with delayed loading spinners on Role Edit page.
+* [UISAUTHCOM-113](https://folio-org.atlassian.net/jira/browse/UISAUTHCOM-113) Issue with delayed/locked up header check-all check boxes in Capabilities/CapabilitySets grids.
 * [UISAUTHCOM-117](https://folio-org.atlassian.net/browse/UISAUTHCOM-117) Bump devDeps - `stripes-cli` to `^6.0.0` and `stripes` to `^10.2.0`.
 
 # [2.2.0](https://github.com/folio-org/stripes-authorization-components/tree/v2.2.0)
