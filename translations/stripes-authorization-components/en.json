@@ -47,6 +47,7 @@
   "crud.duplicate": "Duplicate",
   "crud.duplicate.suffix": "(duplicate)",
   "crud.duplicateRole": "Duplicate role?",
+  "role.default.message": "Default roles: The current role can not be modified directly. If changes are required, duplicate this role and make changes to the duplicate.",
   "crud.duplicateConfirmation": "Are you sure you want to create a duplicate of this role <b>{name}</b>?",
   "form.labels.description": "Description",
   "form.labels.multiplePolicies": "Multiple policies on action {action}",
