@@ -11,7 +11,7 @@
 * [UISAUTHCOM-108](https://folio-org.atlassian.net/browse/UISAUTHCOM-108) Supply `assignedAppIdsMap` prop to the select applications modal.
 * [UISAUTHCOM-111](https://folio-org.atlassian.net/browse/UISAUTHCOM-111) Add `id` prop to Role details pane to resolve pane sizing issues.
 * [UISAUTHCOM-112](https://folio-org.atlassian.net/browse/UISAUTHCOM-112) Resolve issue with delayed loading spinners on Role Edit page.
-
+* [UISAUTHCOM-118](https://folio-org.atlassian.net/browse/UISAUTHCOM-118) Add `<MessageBanner>` to RoleDetails for 'default' roles - that they cannot be modified, but duplicates of default roles can be.
 
 # [2.2.0](https://github.com/folio-org/stripes-authorization-components/tree/v2.2.0)
 
